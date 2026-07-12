@@ -1,9 +1,9 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { Suspense, useMemo, useState } from "react";
 import { useSearchParams } from "next/navigation";
 
-export default function ProductPage() {
+function ProductContent() {
   const searchParams = useSearchParams();
   const productId = Number(searchParams.get("id"));
 
@@ -255,5 +255,19 @@ export default function ProductPage() {
 
       </div>
     </main>
+  );
+}
+
+export default function ProductPage() {
+  return (
+    <Suspense
+      fallback={
+        <main className="min-h-screen bg-[#F5F9FB] flex items-center justify-center">
+          <p>Loading...</p>
+        </main>
+      }
+    >
+      <ProductContent />
+    </Suspense>
   );
 }
