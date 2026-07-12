@@ -1,0 +1,159 @@
+@font-face {
+  font-family: "Camel";
+  src: url("/font/TheYearofTheCamel-Regular.otf") format("opentype");
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Camel";
+  src: url("/font/TheYearofTheCamel-Medium.otf") format("opentype");
+  font-weight: 500;
+}
+
+@font-face {
+  font-family: "Camel";
+  src: url("/font/TheYearofTheCamel-Bold.otf") format("opentype");
+  font-weight: 700;
+}
+
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+/* ========================= */
+/* إعدادات عامة للموقع */
+/* ========================= */
+
+body {
+  background: #F4F7FA;
+  color: #0F172A;
+  font-family: "Camel", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* ========================= */
+/* الناف بار */
+/* ========================= */
+
+nav {
+  border-bottom: 1px solid #E2E8F0 !important;
+  box-shadow: none !important;
+  background: white;
+}
+
+/* ========================= */
+/* الحقول */
+/* ========================= */
+
+input,
+textarea,
+select {
+  color: #0F172A !important;
+  background: white !important;
+  border: 1px solid #CBD5E1 !important;
+  border-radius: 12px;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #64748B !important;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border-color: #005F7A !important;
+  box-shadow: 0 0 0 3px rgba(0, 95, 122, 0.15);
+}
+
+/* ========================= */
+/* الأزرار */
+/* ========================= */
+
+button {
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  opacity: 0.92;
+}
+
+/* ========================= */
+/* الروابط */
+/* ========================= */
+
+a {
+  transition: all 0.2s ease;
+  text-decoration: none;
+}
+
+a:hover {
+  opacity: 0.92;
+}
+
+/* ========================= */
+/* الكروت */
+/* ========================= */
+
+.bg-white {
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+}
+
+/* ========================= */
+/* السحب Scrollbar */
+/* ========================= */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F1F5F9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
+
+/* ========================= */
+/* الصور */
+/* ========================= */
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* ========================= */
+/* تحديد النص */
+/* ========================= */
+
+::selection {
+  background: #005F7A;
+  color: white;
+}
